@@ -7,6 +7,8 @@ RUN apt-get update && \
 
 WORKDIR /usr/local/app
 
+COPY server.js .
+
 # have nodemon available for local dev use (file watching)
 RUN npm install -g nodemon
 
